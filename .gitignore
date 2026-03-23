@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.h5
+models/
+plots/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
